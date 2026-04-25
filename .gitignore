@@ -1,0 +1,7 @@
+node_modules
+.env 
+.venv
+trustchain-env
+__pycache__ 
+
+Project-Document.md 

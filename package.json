@@ -1,0 +1,14 @@
+{
+  "name": "trustchain",
+  "version": "1.0.0",
+  "description": "TrustChain: Web3 Escrow with Fraud Intelligence - Monorepo",
+  "private": true,
+  "scripts": {
+    "dev:backend": "cd backend && npm run dev",
+    "dev:frontend": "cd frontend && npm run dev",
+    "compile:contracts": "cd contracts && npm run compile"
+  },
+  "keywords": ["web3", "escrow", "blockchain", "polygon"],
+  "author": "",
+  "license": "ISC"
+}
